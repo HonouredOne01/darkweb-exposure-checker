@@ -1,0 +1,3 @@
+hari@example.com:pass123
+victim@demo.com:qwerty
+hello@test.com:123456
